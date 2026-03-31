@@ -1,0 +1,16 @@
+# ── Kern-Abhängigkeiten ──────────────────────────────────────────────────────
+anthropic>=0.28.0          # Claude API (claude-sonnet-4-20250514)
+playwright>=1.44.0         # Browser-Automatisierung (Chromium)
+
+# ── PDF-Verarbeitung ─────────────────────────────────────────────────────────
+pdfplumber>=0.11.0         # Primär: saubere Text-Extraktion
+pymupdf>=1.24.0            # Fallback: robuster bei komplexen Layouts
+
+# ── Excel ────────────────────────────────────────────────────────────────────
+openpyxl>=3.1.2            # Lesen/Schreiben von .xlsx + Diagramme
+
+# ── HTTP / Geo ───────────────────────────────────────────────────────────────
+httpx>=0.27.0              # Für Nominatim-Geocoding-Anfragen
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0       # .env-Datei für API-Keys (optional, empfohlen)

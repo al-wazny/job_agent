@@ -1,0 +1,182 @@
+{
+  "fragen_antworten": [
+
+    {
+      "id": "FA-001",
+      "kategorie": "Verfuegbarkeit",
+      "frage_typen": [
+        "Wann können Sie frühestens beginnen?",
+        "Ab wann wären Sie verfügbar?",
+        "Wie ist Ihre Kündigungsfrist?"
+      ],
+      "antwort": "Ich bin ab sofort verfügbar.",
+      "antwort_kurz": "Ab sofort.",
+      "tags": ["verfuegbarkeit", "eintrittsdatum", "kuendigungsfrist"]
+    },
+
+    {
+      "id": "FA-002",
+      "kategorie": "Gehalt",
+      "frage_typen": [
+        "Wie sind Ihre Gehaltsvorstellungen?",
+        "Welches Gehalt erwarten Sie?",
+        "Was sind Ihre Gehaltserwartungen?",
+        "Was verdienen Sie aktuell?"
+      ],
+      "antwort": "Meine Gehaltsvorstellung liegt bei einem Jahresbruttogehalt von bis zu 40.000 €. Ich bin jedoch offen für ein Gespräch, abhängig von den Gesamtkonditionen und Benefits.",
+      "antwort_kurz": "Bis 40.000 € brutto/Jahr.",
+      "tags": ["gehalt", "verguetung", "gehaltsvorstellung"]
+    },
+
+    {
+      "id": "FA-003",
+      "kategorie": "Arbeitsmodell",
+      "frage_typen": [
+        "Bevorzugen Sie Remote-Arbeit oder Präsenz?",
+        "Wie stehen Sie zu Homeoffice?",
+        "Sind Sie bereit, ins Büro zu kommen?",
+        "Wie viele Tage Homeoffice erwarten Sie?"
+      ],
+      "antwort": "Ich bin flexibel und offen für alle Arbeitsmodelle – ob Remote, Hybrid oder vollständig im Büro. Ich passe mich gerne den Anforderungen des Unternehmens an.",
+      "antwort_kurz": "Flexibel, alle Modelle akzeptabel.",
+      "tags": ["remote", "homeoffice", "arbeitsmodell", "praesenz"]
+    },
+
+    {
+      "id": "FA-004",
+      "kategorie": "Motivation",
+      "frage_typen": [
+        "Warum möchten Sie zu uns wechseln?",
+        "Was hat Sie an dieser Stelle angesprochen?",
+        "Warum bewerben Sie sich bei uns?",
+        "Was motiviert Sie an dieser Position?"
+      ],
+      "antwort": "Ihr Unternehmen spricht mich besonders durch [UNTERNEHMENS-MERKMAL] an. Ich suche eine Stelle, bei der ich Verantwortung übernehmen und aktiv zur Produktentwicklung beitragen kann. Die beschriebenen Aufgaben passen sehr gut zu meinen Stärken und meinem nächsten Karriereschritt.",
+      "antwort_kurz": "Wachstumspotenzial, Eigenverantwortung und Passung zum Profil.",
+      "tags": ["motivation", "wechselgrund", "interesse"]
+    },
+
+    {
+      "id": "FA-006",
+      "kategorie": "Ausbildung",
+      "frage_typen": [
+        "Was ist Ihr höchster Bildungsabschluss?",
+        "Haben Sie ein abgeschlossenes Studium?",
+        "Welche Ausbildung haben Sie absolviert?"
+      ],
+      "antwort": "Ich habe eine abgeschlossene Ausbildung zum Fachinformatiker in der Fachrichtung Anwendungsentwicklung.",
+      "antwort_kurz": "Ausbildung zum Fachinformatiker Anwendungsentwicklung.",
+      "tags": ["ausbildung", "studium", "abschluss", "bildung"]
+    },
+
+    {
+      "id": "FA-008",
+      "kategorie": "Staerken",
+      "frage_typen": [
+        "Was sind Ihre größten Stärken?",
+        "Was zeichnet Sie aus?",
+        "Nennen Sie drei Ihrer Stärken."
+      ],
+      "antwort": "Meine größten Stärken sind strukturiertes Problemlösen, selbstständiges Arbeiten und die Fähigkeit, komplexe Sachverhalte klar zu kommunizieren. Ich bringe zudem eine hohe Lernbereitschaft und Zuverlässigkeit mit.",
+      "antwort_kurz": "Analytisch, selbstständig, kommunikativ.",
+      "tags": ["staerken", "eigenschaften", "selbstbild"]
+    },
+
+    {
+      "id": "FA-009",
+      "kategorie": "Schwaechen",
+      "frage_typen": [
+        "Was sind Ihre Schwächen?",
+        "In welchen Bereichen möchten Sie sich verbessern?",
+        "Was ist Ihre größte Schwäche?"
+      ],
+      "antwort": "Ich neige dazu, Aufgaben zu perfektionieren, bevor ich sie abgebe. Das habe ich erkannt und arbeite aktiv daran, pragmatischere Lösungen zu liefern und klare Deadlines zu priorisieren.",
+      "antwort_kurz": "Tendenz zum Perfektionismus – bewusst daran arbeitend.",
+      "tags": ["schwaechen", "selbstreflexion", "entwicklung"]
+    },
+
+    {
+      "id": "FA-010",
+      "kategorie": "Arbeitserlaubnis",
+      "frage_typen": [
+        "Haben Sie eine gültige Arbeitserlaubnis für Deutschland?",
+        "Benötigen Sie ein Arbeitsvisum?",
+        "Sind Sie berechtigt, in Deutschland zu arbeiten?"
+      ],
+      "antwort": "Ja, ich bin EU-Bürger und besitze das uneingeschränkte Recht, in Deutschland zu arbeiten. Ein Visum oder eine gesonderte Arbeitserlaubnis ist nicht erforderlich.",
+      "antwort_kurz": "Ja, uneingeschränkte Arbeitserlaubnis (EU).",
+      "tags": ["arbeitserlaubnis", "visum", "eu", "aufenthaltstitel"]
+    },
+
+    {
+      "id": "FA-011",
+      "kategorie": "Umzugsbereitschaft",
+      "frage_typen": [
+        "Sind Sie umzugsbereit?",
+        "Würden Sie für diese Stelle umziehen?",
+        "Wo wohnen Sie aktuell?"
+      ],
+      "antwort": "Ja, ich bin für eine geeignete Stelle grundsätzlich umzugsbereit.",
+      "antwort_kurz": "Ja, umzugsbereit.",
+      "tags": ["umzug", "mobilitaet", "wohnort"]
+    },
+
+    {
+      "id": "FA-012",
+      "kategorie": "Fuehrerschein",
+      "frage_typen": [
+        "Besitzen Sie einen Führerschein?",
+        "Haben Sie einen PKW-Führerschein?"
+      ],
+      "antwort": "Ich besitze keinen Führerschein.",
+      "antwort_kurz": "Kein Führerschein vorhanden.",
+      "tags": ["fuehrerschein", "mobilitaet", "auto"]
+    },
+
+    {
+      "id": "FA-013",
+      "kategorie": "Reisebereitschaft",
+      "frage_typen": [
+        "Sind Sie reisebereit?",
+        "Wie viel Reisetätigkeit ist für Sie akzeptabel?",
+        "Können Sie bei Bedarf Dienstreisen durchführen?"
+      ],
+      "antwort": "Gelegentliche Dienstreisen (bis ca. 20 % der Arbeitszeit) sind für mich kein Problem. Für häufigere Reisetätigkeit wäre eine vorherige Absprache erforderlich.",
+      "antwort_kurz": "Ja, bis ca. 20 % Reiseanteil.",
+      "tags": ["reise", "dienstreise", "reisebereitschaft"]
+    },
+
+    {
+      "id": "FA-014",
+      "kategorie": "Vertragsart",
+      "frage_typen": [
+        "Suchen Sie eine Vollzeit- oder Teilzeitstelle?",
+        "Wie viele Stunden pro Woche möchten Sie arbeiten?",
+        "Sind Sie an einer Festanstellung interessiert?"
+      ],
+      "antwort": "Ich suche eine Festanstellung in Vollzeit (40 Stunden/Woche). Für interessante Projekte bin ich auch offen für Teilzeit oder flexible Modelle.",
+      "antwort_kurz": "Vollzeit, Festanstellung bevorzugt.",
+      "tags": ["vollzeit", "teilzeit", "festanstellung", "vertragsart"]
+    },
+
+    {
+      "id": "FA-015",
+      "kategorie": "Kuendigungsgrund",
+      "frage_typen": [
+        "Warum verlassen Sie Ihren aktuellen Arbeitgeber?",
+        "Warum möchten Sie wechseln?",
+        "Was ist der Grund für Ihre Jobsuche?"
+      ],
+      "antwort": "Ich schätze meinen aktuellen Arbeitgeber sehr, suche jedoch neue Herausforderungen und möchte mich in einem Umfeld weiterentwickeln, das mehr Wachstumspotenzial und Eigenverantwortung bietet.",
+      "antwort_kurz": "Neue Herausforderungen und Wachstumspotenzial.",
+      "tags": ["wechselgrund", "kuendigung", "jobsuche"]
+    }
+
+  ],
+
+  "meta": {
+    "version": "1.0",
+    "erstellt_am": "2026-03-31",
+    "hinweis": "Felder mit [BITTE ERGAENZEN] muessen noch manuell befuellt werden. Platzhalter wie [UNTERNEHMENS-MERKMAL] werden vom Agenten dynamisch aus dem jeweiligen Stellenangebot befuellt."
+  }
+}

@@ -1,0 +1,20 @@
+# Umgebung & Secrets
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Agent-Daten (persönlich – nicht ins Repo)
+agent_data/lebenslauf.pdf
+agent_data/empfehlungsschreiben.pdf
+agent_data/bewerbungen.xlsx
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
